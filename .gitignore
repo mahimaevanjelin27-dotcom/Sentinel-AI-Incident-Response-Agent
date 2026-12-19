@@ -1,0 +1,40 @@
+﻿.env
+**/.env
+.streamlit/secrets.toml
+
+venv/
+**/venv/
+.venv/
+**/.venv/
+
+__pycache__/
+**/__pycache__/
+*.pyc
+
+*.log
+
+*.db
+*.sqlite
+*.sqlite3
+*_backup.*
+
+*.zip
+
+.vscode/
+.idea/
+
+# Backup environments
+**/venv_backup/
+
+# Duplicate project
+incident_response_agent_redesigned/
+
+
+# Backup environments
+**/venv_backup/
+
+# Duplicate project
+incident_response_agent_redesigned/
+
+
+**/incident_response_agent_redesigned/
