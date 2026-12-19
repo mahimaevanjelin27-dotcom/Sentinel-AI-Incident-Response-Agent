@@ -1,4 +1,4 @@
-﻿import streamlit as st
+import streamlit as st
 from datetime import datetime
 from api import submit_incident
 
@@ -85,7 +85,7 @@ if submitted:
 
             with col2:
                 st.write("**Reported By:**", result["reported_by"])
-                st.write("**Date:**", result.get("created_at", "Not available"))
+                st.write("**Date:**", result["created_at"])
 
             st.divider()
 
@@ -102,7 +102,7 @@ Incident ID: {result['id']}
 Category: {result['category']}
 Source: {result['source']}
 Reported By: {result['reported_by']}
-Date: {result.get('created_at', 'Not available')}
+Date: {result['created_at']}
 
 Description:
 {result['description']}

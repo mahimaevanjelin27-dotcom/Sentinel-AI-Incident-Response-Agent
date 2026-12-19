@@ -41,69 +41,6 @@ if "incident_history" not in st.session_state:
 
 
 # ---------------------------------
-# CUSTOM DASHBOARD CSS
-# ---------------------------------
-
-st.markdown("""
-<style>
-
-.dashboard-status {
-    background: #0d1b2d;
-    border: 1px solid #1e3853;
-    border-radius: 10px;
-    padding: 12px 18px;
-    margin-bottom: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.status-online {
-    color: #36d6a0;
-    font-weight: 700;
-    font-size: 13px;
-}
-
-.dashboard-subtitle {
-    color: #91a8bf;
-    font-size: 13px;
-}
-
-.quick-card {
-    background: linear-gradient(145deg, #10243a, #0b192a);
-    border: 1px solid #1e3853;
-    border-radius: 14px;
-    padding: 20px;
-    min-height: 150px;
-    margin-bottom: 12px;
-}
-
-.quick-card h4 {
-    color: #52c6ff;
-    font-size: 16px;
-    margin-bottom: 10px;
-}
-
-.quick-card p {
-    color: #a9bfd4;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.section-heading {
-    color: #52c6ff;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    margin: 25px 0 12px;
-    text-transform: uppercase;
-}
-
-</style>
-""", unsafe_allow_html=True)
-
-
-# ---------------------------------
 # HEADER
 # ---------------------------------
 

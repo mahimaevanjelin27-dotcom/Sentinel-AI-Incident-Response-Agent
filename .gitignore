@@ -1,40 +1,23 @@
-﻿.env
-**/.env
+# Python environments
+venv/
+.venv/
+backend/venv/
+frontend/venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!**/.env.example
+backend/.env
+frontend/.env
 .streamlit/secrets.toml
 
-venv/
-**/venv/
-.venv/
-**/.venv/
-
+# Python/cache/logs
 __pycache__/
-**/__pycache__/
-*.pyc
-
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
 *.log
-
-*.db
-*.sqlite
-*.sqlite3
-*_backup.*
-
-*.zip
-
-.vscode/
-.idea/
-
-# Backup environments
-**/venv_backup/
-
-# Duplicate project
-incident_response_agent_redesigned/
-
-
-# Backup environments
-**/venv_backup/
-
-# Duplicate project
-incident_response_agent_redesigned/
-
-
-**/incident_response_agent_redesigned/
+.DS_Store
+Thumbs.db
